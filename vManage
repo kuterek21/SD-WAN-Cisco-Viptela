@@ -22,6 +22,11 @@
     commit and-quit
       
   // do sh run system
+===========================================================================================
+IOS-CA method:
+request download tftp://10.110.1.11/PKI.ca
+!
+request root-cert-chain install home/admin/PKI.ca
 -------------------------------------------------------------------------------------------
 ls #checks all the files
     create a key?
