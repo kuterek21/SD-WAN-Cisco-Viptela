@@ -18,3 +18,8 @@ crypto pki export PKI pem url flash:
 tftp-server flash:PKI.ca 
 !
 crypto pki export PKI pem terminal
+
+####################
+
+debug tftp events
+debug tftp packets
