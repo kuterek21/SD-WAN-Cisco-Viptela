@@ -8,7 +8,7 @@ crypto pki server PKI
 database url flash:
 !
 database level complete 
-issuer-name cn=rootca.lab.local
+issuer-name cn=rootca.Networcom.local
 hash sha256
 database archive pkcs12 password cisco123
 grant auto 
